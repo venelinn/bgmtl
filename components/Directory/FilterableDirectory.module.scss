@@ -4,6 +4,8 @@
   --_directory-gap: var(--spacing-6);
   display: grid;
   gap: var(--_directory-gap);
+  // Keeps the last row of cards clear of the footer, however few results show.
+  --_section-padding-bottom: var(--spacing-14);
 
   // No own header: the page's PageHeader band sits right above (with its own
   // bottom padding), so only a small gap before the search.
